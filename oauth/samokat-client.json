@@ -4,8 +4,7 @@
   "client_uri": "https://chtopoestapp.ru",
   "redirect_uris": [
     "chtopoest://oauth/samokat",
-    "https://chtopoestapp.ru/oauth/callback",
-    "http://127.0.0.1:45891/callback"
+    "https://chtopoestapp.ru/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",

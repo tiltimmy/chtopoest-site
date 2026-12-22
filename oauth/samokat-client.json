@@ -1,0 +1,19 @@
+{
+  "client_id": "https://chtopoestapp.ru/oauth/samokat-client.json",
+  "client_name": "Что поесть?",
+  "client_uri": "https://chtopoestapp.ru",
+  "redirect_uris": [
+    "chtopoest://oauth/samokat",
+    "https://chtopoestapp.ru/oauth/callback",
+    "http://127.0.0.1:45891/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp.samokat.showcase:view mcp.samokat.cart:update"
+}

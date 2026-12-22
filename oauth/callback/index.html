@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Возвращаемся в «Что поесть?»</title>
+</head>
+<body style="font-family:-apple-system,system-ui,sans-serif;padding:32px;text-align:center">
+  <p>Возвращаемся в приложение «Что поесть?»…</p>
+  <script>
+    const q = window.location.search || '';
+    if (q) {
+      window.location.replace('chtopoest://oauth/samokat' + q);
+    }
+  </script>
+</body>
+</html>
